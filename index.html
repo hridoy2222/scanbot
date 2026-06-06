@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quotex Assistant Bot</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="bot-icon" id="botIcon">⚡</div>
+
+  <div class="bot-panel" id="botPanel">
+    <div class="panel-header">
+      <span>Quotex Assistant</span>
+      <button id="closeBtn">×</button>
+    </div>
+
+    <div class="signal-box" id="signalBox">
+      WAIT
+    </div>
+
+    <div class="info">
+      <p>Pair: <b id="pairName">EUR/USD OTC</b></p>
+      <p>Confidence: <b id="confidence">0%</b></p>
+      <p>Expiry: <b>1 Minute</b></p>
+      <p>Next signal in: <b id="timer">--</b>s</p>
+    </div>
+
+    <button id="scanBtn">Scan Signal</button>
+    <button id="voiceBtn">Voice ON/OFF</button>
+    <button id="confirmBtn">Manual Trade Confirm</button>
+
+    <p class="warning">⚠ Auto trade নয়। Signal দেখে নিজে confirm করুন।</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
